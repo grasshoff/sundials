@@ -382,7 +382,7 @@
    "source": "catalog.yml: Artikel mit supplement"
   },
   "paper_pages": {
-   "value": 72,
+   "value": 73,
    "source": "data/arxiv/papers.json: Seiten der PDF (pdfinfo)"
   }
  },
