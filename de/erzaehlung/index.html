@@ -10,11 +10,9 @@
   <meta property="og:description" content="Wie aus dem 3D-Scan einer antiken Sonnenuhr eine Entwurfsbreite wird, mit Zahlen aus dem Berliner Register.">
   <meta property="og:type" content="website">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,460;0,9..144,560;1,9..144,460&family=Source+Sans+3:ital,wght@0,400;0,560;0,650;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,560;1,8..60,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/landing.css?v=20261026104622">
-  <link rel="stylesheet" href="../../assets/sundial.css?v=20261026104622">
+  <link rel="stylesheet" href="../../assets/fonts.css?v=20261127094559">
+  <link rel="stylesheet" href="../../assets/landing.css?v=20261127094559">
+  <link rel="stylesheet" href="../../assets/sundial.css?v=20261127094559">
 <!-- famulus:publisher:start -->
 <meta name="referrer" content="no-referrer-when-downgrade">
 <meta name="publisher" content="OpenScienceTechnology GmbH">
@@ -46,14 +44,14 @@
         <p class="kicker">Erzählung</p>
         <h1>Vom Scan<br>zur Breite</h1>
         <p class="lead">Vier Kapitel: die Fläche des Steins, die Verengung vom Katalog auf die Breiten, eine Uhr aus ihren Zeugen gelesen und die Breiten im Mittelmeerraum.</p>
-        <ol class="toc" aria-label="Kapitel"><li><a href="#n1"><span class="n">1</span>Welche Fläche der Stein hat</a></li><li><a href="#n2"><span class="n">2</span>Von 694 Objekten zu 72 Breiten</a></li><li><a href="#n3"><span class="n">3</span>Eine Uhr, mehrere Zeugen</a></li><li><a href="#n4"><span class="n">4</span>Was die Breiten zeigen</a></li></ol>
+        <ol class="toc" aria-label="Kapitel"><li><a href="#n1"><span class="n">1</span>Welche Fläche der Stein hat</a></li><li><a href="#n2"><span class="n">2</span>Von 694 Objekten zu 72 Breiten</a></li><li><a href="#n3"><span class="n">3</span>Eine Uhr, ihre Zeugen und die Klimata</a></li><li><a href="#n4"><span class="n">4</span>Was die Breiten zeigen</a></li></ol>
       </section>
 <section class="chapter" id="n1" data-figure="sd_types">
 <div class="chapter-text">
 <p class="chapter-num">Kapitel 1</p><h2>Welche Fläche der Stein hat</h2>
-<div class="step" data-step="0"><p>Eine Sonnenuhr ist zuerst eine Fläche. Der Katalog nennt den Typ jedes Objekts als Kegel, Kugel, Ebene oder Zylinder, und bei 194 Einträgen sagt er nichts. Das 3D-Modell lässt das Register die Angabe prüfen: Kegel, Kugel und Zylinder werden an denselben Punktsatz des Steins angepasst.</p></div>
-<div class="step" data-step="1" data-highlight="cone-d,sphere-d"><p>Bei 75 der 113 bewerteten Objekte ist ein Modell deutlich besser als die anderen, die Anpassung ist entscheidend: 52 Kegel und 23 Kugeln.</p></div>
-<div class="step" data-step="2" data-highlight="cone-o,sphere-o,cyl-o"><p>Die übrigen Objekte bleiben offen. Ein Fragment mit wenigen Punkten kann nicht zwischen Kegel und Kugel entscheiden; das Register sagt das, statt zu wählen. Darunter sind 5 Zylinder, keiner entscheidend.</p></div>
+<div class="step" data-step="0"><p>Eine Sonnenuhr ist zuerst eine Fläche. Der Katalog nennt den Typ jedes Objekts als Kegel, Kugel, Ebene oder Zylinder, und bei 194 Einträgen sagt er nichts. Das 3D-Modell lässt das Register die Angabe prüfen: Kugel, Zylinder und Kegel werden an die dichte Auswahl der Schattenfläche angepasst, freie Formen zeigen, was jede glatte Fläche erreichen würde.</p></div>
+<div class="step" data-step="1" data-highlight="cone-d,sphere-d,cyl-d"><p>Das Urteil kommt aus einer räumlichen Kreuzvalidierung: Die Fläche wird in Blöcke geteilt, jeder Block einmal zurückgehalten, und eine Form gilt als entschieden, wenn die zweitbeste beim zurückgehaltenen Block mindestens 1,5-mal schlechter passt. Von 100 Objekten mit Flächenauswahl sind 56 entschiedene Kegel, 20 Kugeln und 1 Zylinder.</p></div>
+<div class="step" data-step="2" data-highlight="cone-o,sphere-o,cyl-o"><p>23 Objekte bleiben offen. ObjID 18 im British Museum gehört dazu: nicht entschieden: Kugel vor Kegel (koaxial mit den Tageskreisen, Hold-out 2,90 gegen 3,82 mm, Verhältnis 1,31). Wo die Fläche kein entschiedener Kegel ist, werden die Kegelgrößen (Öffnung, Nodusabstand, Proportion der Mittagsmarken) zurückgehalten; das betrifft 38 Objekte.</p></div>
 </div>
 <div class="chapter-figure"><div class="sticky"><div class="fig"></div></div></div>
 </section>
@@ -62,31 +60,32 @@
 <p class="chapter-num">Kapitel 2</p><h2>Von 694 Objekten zu 72 Breiten</h2>
 <div class="step" data-step="0" data-highlight="0"><p>Der Katalog führt 782 Dialface-Einträge. Manche Objekte tragen mehrere Dialfaces, sodass der Katalog 694 Objekte beschreibt.</p></div>
 <div class="step" data-step="1" data-highlight="1,2"><p>Für 243 Objekte hat das Register einen Messdatensatz; 113 davon haben erkannte Linien und eine Güte. Die übrigen sind nicht schlechter; ihre Vermessung ist nicht abgeschlossen.</p></div>
-<div class="step" data-step="2" data-highlight="3"><p>Für 72 Objekte ist eine Entwurfsbreite bestimmt, 58 als Konsens mehrerer unabhängiger Konstruktionszeugen und 14 aus einem einzigen Zeugen.</p></div>
-<div class="step" data-step="3" data-highlight="4"><p>Für 57 Objekte wird der Kegelwinkel gezeigt. Bei 34 Objekten wird er zurückgehalten, weil der angepasste Kegel nicht hält (siehe die offenen Punkte auf der Zugangsseite).</p></div>
+<div class="step" data-step="2" data-highlight="3"><p>Für 72 Objekte lassen sich die Zeugen der Breite auswerten, 60 davon aus mehreren Zeugen und 12 aus einem einzigen. Die Breite ist keine freie Zahl: Die Uhr wurde für eines der Klimata gemacht, und das Register fragt, welche die Zeugen zulassen (Kapitel 3).</p></div>
+<div class="step" data-step="3" data-highlight="4"><p>Für 47 Objekte wird der Kegelwinkel gezeigt. Bei 44 Objekten wird er zurückgehalten, weil die Fläche kein entschiedener Kegel ist oder der angepasste Kegel nicht hält.</p></div>
 </div>
 <div class="chapter-figure"><div class="sticky"><div class="fig"></div></div></div>
 </section>
 <section class="chapter" id="n3" data-figure="sd_witnesses">
 <div class="chapter-text">
-<p class="chapter-num">Kapitel 3</p><h2>Eine Uhr, mehrere Zeugen</h2>
-<div class="step" data-step="0"><p>Eine Kegelsonnenuhr ist für eine Breite entworfen. Die drei Mittagsmarken legen den Kegel fest, aber nicht die Breite; sie geht nur über die Einteilung der Stundenlinien und die Zurichtung der Steinflächen ein. Das Register führt deshalb unabhängige Konstruktionswege zusammen, seine Zeugen.</p></div>
-<div class="step" data-step="1" data-highlight="hours-SuSo-eps-free,hours-WiSo-eps-free,path-II-front-face,path-I-axis"><p>Die Uhr ObjID 126 aus dem Archäologischen Museum Delos hat 7 Zeugen. 4 davon gehen in den Konsens ein: die Stundenlinien von Sommer und Winter (ohne angenommene Schiefe) und zwei weitere Konstruktionswege, I und II des Aufsatzes S6.</p></div>
-<div class="step" data-step="2" data-highlight="consensus"><p>Der Konsens ist 37,97° ± 0,80°. Die Abbildung markiert die Klimata Delos und Athen, wie Aufsatz S6 sie angibt.</p></div>
-<div class="step" data-step="3"><p>Der Aufsatz zu dieser Uhr (S6) nennt die Breite 38,01°; das Register gibt 37,97°. Die beiden Werte sind nicht abgeglichen, und diese Seite zeigt beide.</p></div>
+<p class="chapter-num">Kapitel 3</p><h2>Eine Uhr, ihre Zeugen und die Klimata</h2>
+<div class="step" data-step="0"><p>Eine Kegelsonnenuhr ist für eine Breite entworfen. Die drei Mittagsmarken legen den Kegel fest, aber nicht die Breite; sie geht über die Neigung der Polachse gegen die Standfläche, die Zurichtung der Stirnfläche und die Einteilung der Stundenlinien ein. Das sind die Zeugen.</p></div>
+<div class="step" data-step="1" data-highlight="phi_seat,phi_front"><p>Die Stundenlinien werden um den Nodus gelesen, den Punkt, von dem der Schatten fällt. Er wird aus der Sommerkurve und aus der Äquinoktialteilung bestimmt; beide stimmen bei ObjID 126 aus Delos überein. Um ihn sind die halben Tagbögen 111,74° im Sommer und 67,97° im Winter; zusammen ergeben sie im Rahmen ihrer Fehler 180°, wie es bei einer stimmigen Uhr sein muss.</p></div>
+<div class="step" data-step="2" data-highlight="h1"><p>Die Breite ist keine freie Zahl. Ptolemäus (Almagest II 6) nennt die Schatten von 25 Parallelen, sieben davon sind die Klimata der Überlieferung, und Vitruv gibt die Verhältnisse für fünf Orte. Das Register fragt, welche davon die Zeugen zulassen. Für ObjID 126: sieben Klimata – entschieden: 13 Hellespont; Almagest II 6 – nicht entschieden: 13 Hellespont (Gewicht 0,62) gegen 12 Smyrna (0,38); Vitruv – nicht entschieden: Tarent 11:9 (Gewicht 0,98).</p></div>
+<div class="step" data-step="3"><p>Eine frühere Lesung dieser Uhr (Aufsatz S6) gab 38,01° und die Klimata Delos und Athen. Delos und Athen gehören nicht zu den Parallelen des Ptolemäus, und die „Winkelverzerrung“ in S6 rührte daher, dass die Stundenlinien um eine Kreismitte statt um den Nodus gelesen wurden. Ein Änderungsvorschlag zu S6 liegt beim Aufsatz.</p></div>
 </div>
 <div class="chapter-figure"><div class="sticky"><div class="fig"></div></div></div>
 </section>
 <section class="chapter" id="n4" data-figure="sd_phi">
 <div class="chapter-text">
 <p class="chapter-num">Kapitel 4</p><h2>Was die Breiten zeigen</h2>
-<div class="step" data-step="0"><p>Die 72 Breiten in Fünf-Grad-Klassen. Die Farbe sagt, wie sie bestimmt wurde: Konsens von Zeugen, ein einzelner Zeuge oder vorläufig.</p></div>
-<div class="step" data-step="1"><p>44 der 72 Werte liegen zwischen 30° und 45°, dem Bereich des griechischen und römischen Mittelmeerraums. Die Schiefe der Ekliptik im Jahr −100 beträgt 23,71°; das astronomische Bild auf der Zugangsseite verwendet sie.</p></div>
-<div class="step" data-step="2"><p>Werte unter 25° sind ein Warnzeichen, kein Ergebnis: 6 Breiten liegen dort, und 0 davon ist ein Konsens ohne Vorläufigkeitsmarke.</p></div>
-<div class="step" data-step="3"><p>Bei 28 Breiten lässt der an die Tageskreise angepasste Kegel einen Rest über 2 mm. Das Register markiert sie als vorläufig. Der deutlichste Fall ist ObjID 18 im British Museum mit 8,87 mm gegen 0,39 bis 0,65 mm bei vier Kontrollkegeln; seine Breite von 41,45° gilt als vorläufig, bis die Frage geklärt ist.</p></div>
+<div class="step" data-step="0"><p>Die 72 Breitenwerte in Fünf-Grad-Klassen, als stetige Vergleichswerte der Zeugen. Die Farbe sagt, wie sie bestimmt wurden: mehrere Zeugen, ein einzelner Zeuge oder vorläufig.</p></div>
+<div class="step" data-step="1"><p>46 der 72 Werte liegen zwischen 30° und 45°, dem Bereich des griechischen und römischen Mittelmeerraums. Die Schiefe der Ekliptik im Jahr −100 beträgt 23,71°; das astronomische Bild auf der Zugangsseite verwendet sie.</p></div>
+<div class="step" data-step="2"><p>Werte unter 25° sind ein Warnzeichen, kein Ergebnis: 8 Breiten liegen dort, und 0 davon ist ein Konsens ohne Vorläufigkeitsmarke.</p></div>
+<div class="step" data-step="3"><p>Im Bestand ist keine der Klimata belegt: Von 48 Objekten mit Zeugen sind 10 für eines der sieben Klimata entschieden, 23 lassen mehrere zu und 15 keines. Bei der Genauigkeit der Scans trifft ein beliebiger Wert in neun von zehn Fällen eines der Klimata; eine Übereinstimmung sagt über die einzelne Uhr wenig. ObjID 18 im British Museum: sieben Klimata – nicht entschieden: 13 Hellespont (Gewicht 1,00); Vitruv – nicht entschieden: Rom 9:8 (Gewicht 0,95) gegen Tarent 11:9 (0,05).</p></div>
 </div>
 <div class="chapter-figure"><div class="sticky"><div class="fig"></div></div></div>
 </section>
+
 
     </div>
   </main>
@@ -94,21 +93,21 @@
   <footer>
     <div class="wrap">
       <div><p>Antike Sonnenuhren</p><p>Gerd Graßhoff, Humboldt-Universität zu Berlin, Forschungsinstitut des Deutschen Museums</p></div>
-      <div><p><a href="../data/manifest.json">Datenmanifest</a> · Stand 26. Oktober 2026</p></div>
+      <div><p><a href="../data/manifest.json">Datenmanifest</a> · Stand 27. November 2026</p></div>
     </div>
     <div class="wrap"></div>
   </footer>
 
-  <script src="../../assets/vendor/d3.v7.min.js?v=20261026104622"></script>
-  <script src="../../assets/vendor/topojson-client.min.js?v=20261026104622"></script>
-  <script src="../../assets/vendor/world-110m.js?v=20261026104622"></script>
-  <script src="../data/bundle.js?v=20261026104622"></script>
-  <script src="../../assets/js/charts.js?v=20261026104622"></script>
-  <script src="../../assets/js/sundial.js?v=20261026104622"></script>
-  <script src="../../assets/js/scrolly.js?v=20261026104622"></script>
+  <script src="../../assets/vendor/d3.v7.min.js?v=20261127094559"></script>
+  <script src="../../assets/vendor/topojson-client.min.js?v=20261127094559"></script>
+  <script src="../../assets/vendor/world-110m.js?v=20261127094559"></script>
+  <script src="../data/bundle.js?v=20261127094559"></script>
+  <script src="../../assets/js/charts.js?v=20261127094559"></script>
+  <script src="../../assets/js/sundial.js?v=20261127094559"></script>
+  <script src="../../assets/js/scrolly.js?v=20261127094559"></script>
 <!-- famulus:publisher:start -->
-<p class="famulus-publisher" style="max-width:46rem;margin:2.5rem auto 1.5rem;padding:.7rem 16px 0;border-top:2px solid #c8a22a;font:13px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;opacity:.8">Herausgegeben von der OpenScienceTechnology GmbH · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p>
-<script>(function(){try{var d=JSON.stringify({u:location.pathname,r:document.referrer,m:""});navigator.sendBeacon?navigator.sendBeacon("https://lettre.ngrok.dev/famulus-counter/api/hit",d):fetch("https://lettre.ngrok.dev/famulus-counter/api/hit",{method:'POST',body:d,keepalive:true,mode:'no-cors'})}catch(e){}})();</script>
+<p class="famulus-publisher" style="max-width:46rem;margin:2.5rem auto 1.5rem;padding:.7rem 16px 0;border-top:2px solid #c8a22a;font:13px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;opacity:.8">Herausgegeben von der OpenScienceTechnology GmbH · <a style="color:inherit" href="/impressum/">Impressum</a> · <a style="color:inherit" href="/datenschutz/">Datenschutz</a> · <a style="color:inherit" href="/certificate/1.0/regeln/">Zertifikat und Regeln</a></p>
+<script>(function(){try{var C="https://lettre.ngrok.dev/famulus-counter/api/hit",L=C.replace(/hit$/,'leave'),q=new URLSearchParams(location.search),v=Math.random().toString(36).slice(2,12),u=location.pathname;function S(a,b){navigator.sendBeacon?navigator.sendBeacon(a,b):fetch(a,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}S(C,JSON.stringify({u:u,r:document.referrer,m:"",v:v,c:q.get('c')||q.get('utm_campaign')||''}));var a=0,t=document.visibilityState=='visible'?Date.now():0,s=0,x='',g='',k='';function sc(){var h=document.documentElement;s=Math.max(s,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(h.scrollHeight,1)*100)))}addEventListener('scroll',sc,{passive:true});addEventListener('load',sc);sc();document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('a[href]');if(l&&/^https?:$/.test(l.protocol)){var i=l.host==location.host;x=i?'in':'out';g=i?l.pathname+l.hash:l.host;k=(l.getAttribute('aria-label')||l.textContent||'').replace(/\s+/g,' ').trim().slice(0,80);B()}},true);function B(){S(L,JSON.stringify({u:u,v:v,d:Math.round((a+(t?Date.now()-t:0))/1000),s:s,x:x,t:g,k:k}))}function F(){if(t){a+=Date.now()-t;t=0}B()}document.addEventListener('visibilitychange',function(){document.visibilityState=='hidden'?F():t=Date.now()});addEventListener('pagehide',function(){if(t)F()})}catch(e){}})();</script>
 <noscript><img src="https://lettre.ngrok.dev/famulus-counter/api/hit.gif?u=/sundials/de/erzaehlung/&amp;m=" width="1" height="1" alt=""></noscript>
 <!-- famulus:publisher:end -->
 </body>

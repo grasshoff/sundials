@@ -13,6 +13,78 @@
    "value": "https://famulus.lettre.ai/live/ancient-sundial/",
    "source": "SUNDIALS_ANIM_BASE"
   },
+  "sd_surf_n": {
+   "value": 100,
+   "source": "BSDP_measurements.json (repository export): surface (template verdict)"
+  },
+  "sd_surf_cone": {
+   "value": 56,
+   "source": "BSDP_measurements.json (repository export): surface.type = cone"
+  },
+  "sd_surf_sphere": {
+   "value": 20,
+   "source": "BSDP_measurements.json (repository export): surface.type = sphere"
+  },
+  "sd_surf_cyl": {
+   "value": 1,
+   "source": "BSDP_measurements.json (repository export): surface.type = cylinder"
+  },
+  "sd_surf_open": {
+   "value": 23,
+   "source": "BSDP_measurements.json (repository export): surface.type leer (nicht entschieden)"
+  },
+  "sd_masked": {
+   "value": 38,
+   "source": "BSDP_measurements.json (repository export): masked_quantities"
+  },
+  "sd_klimata_n": {
+   "value": 48,
+   "source": "BSDP_measurements.json (repository export): klimata"
+  },
+  "sd_kl_alm_dec": {
+   "value": 3,
+   "source": "BSDP_measurements.json (repository export): klimata.almagest_ii6 entschieden"
+  },
+  "sd_kl_alm_comp": {
+   "value": 38,
+   "source": "BSDP_measurements.json (repository export): klimata.almagest_ii6 verträglich, nicht entschieden"
+  },
+  "sd_kl_alm_none": {
+   "value": 7,
+   "source": "BSDP_measurements.json (repository export): klimata.almagest_ii6 kein Klima verträglich"
+  },
+  "sd_kl_seven_dec": {
+   "value": 10,
+   "source": "BSDP_measurements.json (repository export): klimata.sieben_klimata entschieden"
+  },
+  "sd_kl_seven_comp": {
+   "value": 23,
+   "source": "BSDP_measurements.json (repository export): klimata.sieben_klimata verträglich, nicht entschieden"
+  },
+  "sd_kl_seven_none": {
+   "value": 15,
+   "source": "BSDP_measurements.json (repository export): klimata.sieben_klimata kein Klima verträglich"
+  },
+  "sd_kl_vit_dec": {
+   "value": 3,
+   "source": "BSDP_measurements.json (repository export): klimata.vitruv_ix7 entschieden"
+  },
+  "sd_kl_vit_comp": {
+   "value": 29,
+   "source": "BSDP_measurements.json (repository export): klimata.vitruv_ix7 verträglich, nicht entschieden"
+  },
+  "sd_kl_vit_none": {
+   "value": 16,
+   "source": "BSDP_measurements.json (repository export): klimata.vitruv_ix7 kein Klima verträglich"
+  },
+  "sd_photo_objs": {
+   "value": 150,
+   "source": "BSDP_measurements.json (repository export): photographs (eigene Fotoserie)"
+  },
+  "sd_splat_objs": {
+   "value": 1,
+   "source": "BSDP_measurements.json (repository export): splats"
+  },
   "sd_catalogue": {
    "value": 782,
    "source": "BSDP_objects.cite.json (repository catalogue): Objekte"
@@ -46,11 +118,11 @@
    "source": "BSDP_objects.cite.json (repository catalogue) (verschiedene obj_id) minus Datensätze im Katalog"
   },
   "sd_phi_30_45": {
-   "value": 44,
+   "value": 46,
    "source": "BSDP_measurements.json (repository export): phi von 30 bis unter 45 Grad"
   },
   "sd_phi_lt25": {
-   "value": 6,
+   "value": 8,
    "source": "BSDP_measurements.json (repository export): phi unter 25 Grad"
   },
   "sd_phi_lt25_cons": {
@@ -74,23 +146,23 @@
    "source": "BSDP_measurements.json (repository export): phi"
   },
   "sd_phi_cons": {
-   "value": 58,
+   "value": 60,
    "source": "BSDP_measurements.json (repository export): phi.basis = consensus of witnesses"
   },
   "sd_phi_single": {
-   "value": 14,
+   "value": 12,
    "source": "BSDP_measurements.json (repository export): phi.basis = single witness"
   },
   "sd_phi_prov": {
-   "value": 28,
+   "value": 35,
    "source": "BSDP_measurements.json (repository export): phi vorhanden und cone_half_angle_withheld (Kegelrest über 2 mm)"
   },
   "sd_angle_n": {
-   "value": 57,
+   "value": 47,
    "source": "BSDP_measurements.json (repository export): cone_half_angle_deg"
   },
   "sd_angle_withheld": {
-   "value": 34,
+   "value": 44,
    "source": "BSDP_measurements.json (repository export): cone_half_angle_withheld"
   },
   "sd_cone": {
@@ -126,7 +198,7 @@
    "source": "BSDP_measurements.json (repository export): n_day_lines"
   },
   "sd_klima_n": {
-   "value": 58,
+   "value": 48,
    "source": "BSDP_measurements.json (repository export): klima"
   },
   "sd_pipeline_records": {
@@ -142,19 +214,19 @@
    "source": "quantity.basis: eps_ref=23.7096 from Skyfield at year -100 (astro_picture.py)"
   },
   "sd_phi_18": {
-   "value": 41.45,
+   "value": 41.75,
    "source": "BSDP_measurements.json (repository export): object 18 phi"
   },
   "sd_phi_sd_18": {
-   "value": 0.37,
+   "value": 1.36,
    "source": "BSDP_measurements.json (repository export): object 18 phi.sigma"
   },
   "sd_phi_126": {
-   "value": 37.97,
+   "value": 39.12,
    "source": "BSDP_measurements.json (repository export): object 126 phi"
   },
   "sd_phi_sd_126": {
-   "value": 0.8,
+   "value": 1.39,
    "source": "BSDP_measurements.json (repository export): object 126 phi.sigma"
   },
   "sd_phi_128": {
@@ -226,12 +298,76 @@
    "source": "BSDP_objects.cite.json (repository catalogue): verschiedene site.name"
   },
   "sd_wit_126_n": {
-   "value": 7,
-   "source": "ai-sundial3d/db/sundials.duckdb: quantity phi, ObjID 126, einzelne Zeugen"
+   "value": 6,
+   "source": "BSDP_measurements.json (repository export): klima_witnesses_deg von ObjID 126"
   },
   "sd_wit_126_members": {
-   "value": 4,
-   "source": "ai-sundial3d/db/sundials.duckdb: consensus.basis von ObjID 126"
+   "value": 2,
+   "source": "BSDP_measurements.json (repository export): Ebenenzeugen von ObjID 126"
+  },
+  "sd_hs_126": {
+   "value": 111.74,
+   "source": "BSDP_measurements.json (repository export): ObjID 126 H_S um den Nodus"
+  },
+  "sd_hw_126": {
+   "value": 67.97,
+   "source": "BSDP_measurements.json (repository export): ObjID 126 H_W um den Nodus"
+  },
+  "sd_kl_alm_18": {
+   "value": "nicht entschieden: 13 Hellespont (Gewicht 0,63) gegen 14 Massalia (0,36)",
+   "source": "BSDP_measurements.json (repository export): ObjID 18 klimata.almagest_ii6.verdict"
+  },
+  "sd_kl_alm_18_en": {
+   "value": "not decided: 13 Hellespont (weight 0.63) against 14 Massalia (0.36)",
+   "source": "BSDP_measurements.json (repository export): ObjID 18 klimata.almagest_ii6.verdict (English)"
+  },
+  "sd_kl_seven_18": {
+   "value": "nicht entschieden: 13 Hellespont (Gewicht 1,00)",
+   "source": "BSDP_measurements.json (repository export): ObjID 18 klimata.sieben_klimata.verdict"
+  },
+  "sd_kl_seven_18_en": {
+   "value": "not decided: 13 Hellespont (weight 1.00)",
+   "source": "BSDP_measurements.json (repository export): ObjID 18 klimata.sieben_klimata.verdict (English)"
+  },
+  "sd_kl_vit_18": {
+   "value": "nicht entschieden: Rom 9:8 (Gewicht 0,95) gegen Tarent 11:9 (0,05)",
+   "source": "BSDP_measurements.json (repository export): ObjID 18 klimata.vitruv_ix7.verdict"
+  },
+  "sd_kl_vit_18_en": {
+   "value": "not decided: Rome 9:8 (weight 0.95) against Tarentum 11:9 (0.05)",
+   "source": "BSDP_measurements.json (repository export): ObjID 18 klimata.vitruv_ix7.verdict (English)"
+  },
+  "sd_kl_alm_126": {
+   "value": "nicht entschieden: 13 Hellespont (Gewicht 0,62) gegen 12 Smyrna (0,38)",
+   "source": "BSDP_measurements.json (repository export): ObjID 126 klimata.almagest_ii6.verdict"
+  },
+  "sd_kl_alm_126_en": {
+   "value": "not decided: 13 Hellespont (weight 0.62) against 12 Smyrna (0.38)",
+   "source": "BSDP_measurements.json (repository export): ObjID 126 klimata.almagest_ii6.verdict (English)"
+  },
+  "sd_kl_seven_126": {
+   "value": "entschieden: 13 Hellespont",
+   "source": "BSDP_measurements.json (repository export): ObjID 126 klimata.sieben_klimata.verdict"
+  },
+  "sd_kl_seven_126_en": {
+   "value": "decided: 13 Hellespont",
+   "source": "BSDP_measurements.json (repository export): ObjID 126 klimata.sieben_klimata.verdict (English)"
+  },
+  "sd_kl_vit_126": {
+   "value": "nicht entschieden: Tarent 11:9 (Gewicht 0,98)",
+   "source": "BSDP_measurements.json (repository export): ObjID 126 klimata.vitruv_ix7.verdict"
+  },
+  "sd_kl_vit_126_en": {
+   "value": "not decided: Tarentum 11:9 (weight 0.98)",
+   "source": "BSDP_measurements.json (repository export): ObjID 126 klimata.vitruv_ix7.verdict (English)"
+  },
+  "sd_surf_18": {
+   "value": "nicht entschieden: Kugel vor Kegel (koaxial mit den Tageskreisen, Hold-out 2,90 gegen 3,82 mm, Verhältnis 1,31)",
+   "source": "BSDP_measurements.json (repository export): ObjID 18 surface.verdict"
+  },
+  "sd_surf_18_en": {
+   "value": "not decided: sphere before cone (coaxial with the day circles, hold-out 2.90 against 3.82 mm, ratio 1.31)",
+   "source": "BSDP_measurements.json (repository export): ObjID 18 surface.verdict (English)"
   },
   "lit_docs": {
    "value": 7,
@@ -242,11 +378,11 @@
    "source": "PDAI sundial: Seitenordner"
   },
   "paper_n": {
-   "value": 7,
+   "value": 8,
    "source": "catalog.yml: Artikel mit supplement"
   },
   "paper_pages": {
-   "value": 53,
+   "value": 72,
    "source": "data/arxiv/papers.json: Seiten der PDF (pdfinfo)"
   }
  },
