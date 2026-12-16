@@ -535,7 +535,7 @@
   },
   "nm_kernel_best_wall_s": {
    "value": 50.64,
-   "source": "fakten.json <- ai-sundial3d/ai-object3d/docs/sfm-kernel-loop-2026-12-16/learning_curve.json: claude2 (kept)"
+   "source": "fakten.json <- ai-sundial3d/ai-object3d/docs/sfm-kernel-loop-2026-12-16/learning_curve.json: kept version of the round"
   },
   "nm_kernel_speedup_wall": {
    "value": 8.4,
