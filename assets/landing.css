@@ -248,6 +248,8 @@ section.band > h2, .band-title {
 }
 .facsimile:hover { border-color: var(--oxford); }
 .facsimile img { display: block; width: 100%; aspect-ratio: 5 / 7; object-fit: cover; object-position: top; background: #eee; }
+.facsimiles.wide { grid-template-columns: repeat(2, 1fr); }
+.facsimiles.wide .facsimile img { aspect-ratio: auto; object-fit: contain; background: #fff; }
 .facsimile .d { display: block; font-family: var(--sans); font-size: 0.76rem; color: var(--gold-deep); margin-top: 0.45rem; font-weight: 650; }
 .facsimile .c { display: block; font-family: var(--sans); font-size: 0.8rem; line-height: 1.3; margin-top: 0.15rem; }
 

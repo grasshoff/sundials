@@ -369,20 +369,212 @@
    "value": "not decided: sphere before cone (coaxial with the day circles, hold-out 2.90 against 3.82 mm, ratio 1.31)",
    "source": "BSDP_measurements.json (repository export): ObjID 18 surface.verdict (English)"
   },
+  "nm_sp_dials": {
+   "value": 199,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials"
+  },
+  "nm_sp_class_D": {
+   "value": 70,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.kind == D"
+  },
+  "nm_sp_class_C": {
+   "value": 63,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.kind == C"
+  },
+  "nm_sp_class_B": {
+   "value": 31,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.kind == B"
+  },
+  "nm_sp_class_A": {
+   "value": 35,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.kind == A"
+  },
+  "nm_sp_sg": {
+   "value": 79,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials with s:g"
+  },
+  "nm_sp_form_Kugel": {
+   "value": 50,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.form == Kugel"
+  },
+  "nm_sp_form_Kegel oder Kugel": {
+   "value": 8,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.form == Kegel oder Kugel"
+  },
+  "nm_sp_form_Kegel": {
+   "value": 115,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.form == Kegel"
+  },
+  "nm_sp_form_Zylinder": {
+   "value": 18,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.form == Zylinder"
+  },
+  "nm_sp_form_–": {
+   "value": 8,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: dials.form == –"
+  },
+  "nm_sp_d_S_r_S_n": {
+   "value": 35,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: groups.d_S:r_S.n"
+  },
+  "nm_sp_d_S_r_S_median": {
+   "value": 0.441,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: groups.d_S:r_S.median"
+  },
+  "nm_sp_d_W_r_W_n": {
+   "value": 35,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: groups.d_W:r_W.n"
+  },
+  "nm_sp_d_W_r_W_median": {
+   "value": 0.423,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/katalog.json: groups.d_W:r_W.median"
+  },
+  "nm_hp_dials": {
+   "value": 199,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/buendel_uebersicht.json"
+  },
+  "nm_hp_found": {
+   "value": 26,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/buendel_uebersicht.json: reason empty and phi_deg present"
+  },
+  "nm_sfm_objects": {
+   "value": 237,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: objects"
+  },
+  "nm_sfm_photos": {
+   "value": 3515,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: photos"
+  },
+  "nm_sfm_photos_registered": {
+   "value": 2663,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: photos_registered"
+  },
+  "nm_sfm_objects_with_a_reconstruction": {
+   "value": 236,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: objects_with_a_reconstruction"
+  },
+  "nm_sfm_objects_placed_on_model": {
+   "value": 155,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: objects_placed_on_model"
+  },
+  "nm_sfm_photos_in_model_frame": {
+   "value": 1703,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: photos_in_model_frame"
+  },
+  "nm_sfm_objects_mesh_as_stored": {
+   "value": 149,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: objects_mesh_as_stored"
+  },
+  "nm_sfm_lines_of_models": {
+   "value": 198,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: lines_of_models"
+  },
+  "nm_sfm_lines_confirmed_by_photographs": {
+   "value": 78,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: lines_confirmed_by_photographs"
+  },
+  "nm_sfm_mirror_only": {
+   "value": 0,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: objects_fitting_mirror_image"
+  },
+  "nm_sfm_heldout_n": {
+   "value": 196,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: rows.held_out_px"
+  },
+  "nm_sfm_heldout_median_px": {
+   "value": 0.86,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: median rows.held_out_px"
+  },
+  "nm_sfm_heldout_p90_px": {
+   "value": 2.01,
+   "source": "fakten.json <- ai-sundial3d/reports/sfm/uebersicht.json: 90 % of rows.held_out_px"
+  },
+  "nm_pc_dials_tried": {
+   "value": 194,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr*/foto.json"
+  },
+  "nm_pc_charts": {
+   "value": 126,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr*/foto.json: ok"
+  },
+  "nm_pc_median_of_medians_mm": {
+   "value": 0.198,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr*/foto.json: median of stereo_against_stored_surface_mm.median"
+  },
+  "nm_pc_median_of_p90_mm": {
+   "value": 0.725,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr*/foto.json: median of stereo_against_stored_surface_mm.p90"
+  },
+  "nm_pc_scan_126_median_mm": {
+   "value": 0.236,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr126/foto.json (independent ATOS scan)"
+  },
+  "nm_pc_scan_126_p90_mm": {
+   "value": 0.765,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr126/foto.json"
+  },
+  "nm_pc_scan_126_photos": {
+   "value": 9,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr126/foto.json: photos_used"
+  },
+  "nm_pc_scan_518_median_mm": {
+   "value": 0.405,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr518/foto.json (independent ATOS scan)"
+  },
+  "nm_pc_scan_518_p90_mm": {
+   "value": 1.231,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr518/foto.json"
+  },
+  "nm_pc_scan_518_photos": {
+   "value": 8,
+   "source": "fakten.json <- ai-sundial3d/reports/kegeluhren-katalog-2/uhr518/foto.json: photos_used"
+  },
+  "nm_kernel_python_wall_s": {
+   "value": 426.54,
+   "source": "fakten.json <- ai-sundial3d/ai-object3d/docs/sfm-kernel-loop-2026-12-16/learning_curve.json"
+  },
+  "nm_kernel_best_wall_s": {
+   "value": 50.64,
+   "source": "fakten.json <- ai-sundial3d/ai-object3d/docs/sfm-kernel-loop-2026-12-16/learning_curve.json: claude2 (kept)"
+  },
+  "nm_kernel_speedup_wall": {
+   "value": 8.4,
+   "source": "fakten.json <- ai-sundial3d/ai-object3d/docs/sfm-kernel-loop-2026-12-16/learning_curve.json"
+  },
+  "nm_kernel_speedup_cpu": {
+   "value": 7.6,
+   "source": "fakten.json <- ai-sundial3d/ai-object3d/docs/sfm-kernel-loop-2026-12-16/learning_curve.json"
+  },
+  "nm_rti_dials": {
+   "value": 5,
+   "source": "fakten.json <- ai-sundial3d/reports/rti/rti_*.json with mirror_test.decided"
+  },
+  "nm_rti_open": {
+   "value": 3,
+   "source": "fakten.json: rti_* decided = false"
+  },
+  "nm_mirror_undecided_n": {
+   "value": 5,
+   "source": "fakten.json: sfm_mirror_undecided"
+  },
+  "nm_sfm_objects_not_placed": {
+   "value": 82,
+   "source": "fakten.json: sfm_objects - sfm_objects_placed_on_model"
+  },
   "lit_docs": {
-   "value": 7,
+   "value": 21,
    "source": "PDAI sundial: Ordner mit pdai-config.json"
   },
   "lit_pages": {
-   "value": 1066,
+   "value": 1892,
    "source": "PDAI sundial: Seitenordner"
   },
   "paper_n": {
-   "value": 8,
+   "value": 9,
    "source": "catalog.yml: Artikel mit supplement"
   },
   "paper_pages": {
-   "value": 73,
+   "value": 93,
    "source": "data/arxiv/papers.json: Seiten der PDF (pdfinfo)"
   }
  },
