@@ -30,9 +30,11 @@ canvas.ball { width:168px; height:168px; display:block; margin:6px auto; cursor:
 .btn { background:var(--oxford3); color:#fff; border:1px solid var(--gold); border-radius:5px; padding:6px 11px; cursor:pointer; font-size:13px; } .btn:hover { background:#1c4f86; } .btn.ghost { background:transparent; }
 .btns { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0; }
 .chips { display:flex; flex-wrap:wrap; gap:5px; } .chip { background:var(--oxford2); color:var(--ink); border:1px solid var(--oxford3); border-radius:14px; padding:4px 11px; font-size:13px; cursor:pointer; }
-dl { display:grid; grid-template-columns:92px 1fr; gap:4px 8px; margin:0; font-size:13px; } dt { color:var(--muted); } dd { margin:0; overflow-wrap:anywhere; }
+dl { display:grid; grid-template-columns:92px 1fr; gap:4px 8px; margin:0; font-size:13px; } dt { color:var(--muted); } dd { margin:0; overflow-wrap:anywhere; } dd a { color:var(--gold2); }
 .scale { height:10px; border-radius:3px; margin:4px 0 2px; } .ends { display:flex; justify-content:space-between; font-size:12px; color:var(--muted); }
 .fatal { position:fixed; inset:30% 20% auto; background:#7a2b1e; color:#fff; padding:16px; border-radius:8px; }
-@media (max-width:820px) { #dial { flex-direction:column-reverse; } #panel { width:100%; min-width:0; height:42%; } .by,#prev,#next { display:none; } #views { max-width:calc(100% - 190px); } }
+.famulus-publisher { position:fixed; z-index:4; left:0; right:0; bottom:0; max-width:none !important; margin:0 !important; padding:3px 14px !important; border-top:1px solid var(--gold) !important; background:var(--oxford); color:var(--muted); font-size:12px !important; opacity:1 !important; white-space:nowrap; overflow-x:auto; }
+body:has(.famulus-publisher) #dial { bottom:25px; }
+@media (max-width:820px) { .title #sub { display:none; } .actions { gap:6px; } .actions .btn { padding:5px 8px; font-size:12px; } #dial { flex-direction:column-reverse; } #panel { width:100%; min-width:0; height:42%; } .by,#prev,#next { display:none; } #views { top:46px; right:10px; max-width:none; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; touch-action:pan-x; } .tab { flex:none; } }
 
 .note{border-left:3px solid var(--gold,#f2c14e);padding:.1rem 0 .1rem .6rem;font-size:12.5px;line-height:1.45}
