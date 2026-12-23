@@ -1,0 +1,1 @@
+import{a as n,c as o,e as t,f as i,l as d}from"./part-LAJJLFEV.js";var a=+(location.pathname.match(/(\d{1,4})\/?$/)??[])[1],h=a&&(await i("data/index.json").catch(()=>[])).find(r=>r.n===a);h&&d(n("#hint"),`You may be looking for dial ${a}: `,o("a",{href:t(`dial/${a}/`)},h.t),".");
